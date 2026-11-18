@@ -13,7 +13,7 @@ end
 # Per-user tool dirs must beat Homebrew/system copies. The brew setup in 10-*.fish moves brew to the
 # front, so it calls this again afterwards. Earlier arguments end up first on PATH.
 function __dotfiles_front_user_paths
-    fish_add_path --global --move --path $HOME/.local/bin $HOME/.cargo/bin $HOME/go/bin $BUN_INSTALL/bin
+    fish_add_path --global --move --path $HOME/.flow/bin $HOME/.local/bin $HOME/.cargo/bin $HOME/go/bin $BUN_INSTALL/bin
 end
 __dotfiles_front_user_paths
 
